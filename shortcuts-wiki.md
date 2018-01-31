@@ -1,4 +1,3 @@
-# shortcuts wiki
 `shortcuts` is an R package created to facilitate irritating tasks in R.
 
 ## current functions
